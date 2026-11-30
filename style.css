@@ -191,6 +191,7 @@ main {
 
 .content h1 {
   font-size: clamp(2rem, 6vw, 5rem);
+  font-weight: 800;
   color:red;
   margin: 1rem 0;
   line-height: 0.9;
